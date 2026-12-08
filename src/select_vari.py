@@ -5,7 +5,8 @@ Usage: python select_vari.py SIZES_FILE SHARD NSHARDS OUT.parquet
 Loose cuts (refined offline), calibrated so that KIC 8462852 itself passes with margin (its DR4 light curve: range 0.027,
 5*sigma_MAD 0.020, G skew 0.99, kurtosis 2.0, BP skew 0.98, Pearson(G,BP) 0.94, Pearson(G,RP) 0.76):
 >=40 G FoV epochs, median G < 17.5, 0.015 < G range < 1.2 mag, range > 5*sigma_MAD, G skew > 0.7, G kurtosis > 1,
-BP skew > 0.5, Pearson(G,BP) > 0.5, Pearson(G,RP) > 0.3."""
+Pearson(G,BP) > 0.4, Pearson(G,RP) > 0.2. (A BP-skewness cut was dropped: injection tests showed epoch-level BP
+outliers make it reject ~half of real injected dippers; see src/inject_boy.py.)"""
 import sys, io, time, urllib.request
 import pyarrow.parquet as pq, pyarrow as pa, pyarrow.compute as pc
 BASE = "https://cdn.gea.esac.esa.int/Gaia/gdr4/Variability/VariSummary/"
@@ -33,8 +34,8 @@ for i, f in enumerate(mine):
     g = lambda c: t[c]
     m = pc.greater_equal(g('num_selected_g_fov'), 40)
     for c, op, v in (('median_mag_g_fov', pc.less, 17.5), ('range_mag_g_fov', pc.greater, 0.015), ('range_mag_g_fov', pc.less, 1.2),
-                     ('skewness_mag_g_fov', pc.greater, 0.7), ('kurtosis_mag_g_fov', pc.greater, 1.0), ('skewness_mag_bp', pc.greater, 0.5),
-                     ('pearson_mag_g_bp', pc.greater, 0.5), ('pearson_mag_g_rp', pc.greater, 0.3)):
+                     ('skewness_mag_g_fov', pc.greater, 0.7), ('kurtosis_mag_g_fov', pc.greater, 1.0),
+                     ('pearson_mag_g_bp', pc.greater, 0.4), ('pearson_mag_g_rp', pc.greater, 0.2)):
         m = pc.and_(m, op(g(c), v))
     m = pc.and_(m, pc.greater(g('range_mag_g_fov'), pc.multiply(g('mad_mag_g_fov'), 5 * 1.4826)))
     s = t.filter(pc.fill_null(m, False))
