@@ -74,8 +74,8 @@ if __name__ == "__main__":
         s1, bc, nd_ = run(srcs[s], rng)
         rows.append(dict(source_id=s, G=gmag[s], nd=0, d=0, w=0, stage1=s1, boy=bc, ndet=nd_))
     print("null: stage1 pass", np.mean([r["stage1"] for r in rows]), "boyajian-class FP", np.sum([r["boy"] for r in rows]), flush=True)
-    grid = [(nd, d, w) for nd in (2, 3, 5) for d in (0.01, 0.02, 0.05, 0.1, 0.2) for w in (0.5, 1.0, 3.0)]
-    sub = ok[:400]
+    grid = [(nd, d, w) for nd in (2, 5, 10, 20, 40) for d in (0.02, 0.05, 0.1, 0.2) for w in (1.0, 3.0, 10.0)]
+    sub = ok[:200]
     for nd, d, w in grid:
         for s in sub:
             s1, bc, nd_ = run(srcs[s], rng, nd, d, w)
