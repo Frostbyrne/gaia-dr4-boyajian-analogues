@@ -2,8 +2,10 @@
 multi-band faint excursions on an otherwise quiet light curve.
 Adapted from Frostbyrne/gaia-dr4-fading-stars src/select_vari.py.
 Usage: python select_vari.py SIZES_FILE SHARD NSHARDS OUT.parquet
-Loose cuts (refined offline): >=40 G FoV epochs, median G < 17.5, 0.03 < G range < 1.2 mag, range > 6*sigma_MAD,
-G-mag skewness > 1.5, BP and RP skewness > 1, Pearson(G,BP) and Pearson(G,RP) > 0.3."""
+Loose cuts (refined offline), calibrated so that KIC 8462852 itself passes with margin (its DR4 light curve: range 0.027,
+5*sigma_MAD 0.020, G skew 0.99, kurtosis 2.0, BP skew 0.98, Pearson(G,BP) 0.94, Pearson(G,RP) 0.76):
+>=40 G FoV epochs, median G < 17.5, 0.015 < G range < 1.2 mag, range > 5*sigma_MAD, G skew > 0.7, G kurtosis > 1,
+BP skew > 0.5, Pearson(G,BP) > 0.5, Pearson(G,RP) > 0.3."""
 import sys, io, time, urllib.request
 import pyarrow.parquet as pq, pyarrow as pa, pyarrow.compute as pc
 BASE = "https://cdn.gea.esac.esa.int/Gaia/gdr4/Variability/VariSummary/"
@@ -30,11 +32,11 @@ for i, f in enumerate(mine):
     nin += t.num_rows
     g = lambda c: t[c]
     m = pc.greater_equal(g('num_selected_g_fov'), 40)
-    for c, op, v in (('median_mag_g_fov', pc.less, 17.5), ('range_mag_g_fov', pc.greater, 0.03), ('range_mag_g_fov', pc.less, 1.2),
-                     ('skewness_mag_g_fov', pc.greater, 1.5), ('skewness_mag_bp', pc.greater, 1.0), ('skewness_mag_rp', pc.greater, 1.0),
-                     ('pearson_mag_g_bp', pc.greater, 0.3), ('pearson_mag_g_rp', pc.greater, 0.3)):
+    for c, op, v in (('median_mag_g_fov', pc.less, 17.5), ('range_mag_g_fov', pc.greater, 0.015), ('range_mag_g_fov', pc.less, 1.2),
+                     ('skewness_mag_g_fov', pc.greater, 0.7), ('kurtosis_mag_g_fov', pc.greater, 1.0), ('skewness_mag_bp', pc.greater, 0.5),
+                     ('pearson_mag_g_bp', pc.greater, 0.5), ('pearson_mag_g_rp', pc.greater, 0.3)):
         m = pc.and_(m, op(g(c), v))
-    m = pc.and_(m, pc.greater(g('range_mag_g_fov'), pc.multiply(g('mad_mag_g_fov'), 6 * 1.4826)))
+    m = pc.and_(m, pc.greater(g('range_mag_g_fov'), pc.multiply(g('mad_mag_g_fov'), 5 * 1.4826)))
     s = t.filter(pc.fill_null(m, False))
     tabs.append(s)
     print(i, len(mine), f, t.num_rows, s.num_rows, flush=True)
