@@ -33,8 +33,9 @@ def stage1(gt, gf, bt, bf, rt, rf):
     rng_ = np.ptp(g); mad = np.median(np.abs(g - np.median(g)))
     g1, b1 = matched(gtt, g, btt, b); g2, r1 = matched(gtt, g, rtt, r)
     pb = np.corrcoef(g1, b1)[0, 1] if len(g1) > 5 else 0; pr = np.corrcoef(g2, r1)[0, 1] if len(g2) > 5 else 0
-    return bool(0.015 < rng_ < 1.2 and rng_ > 5 * 1.4826 * mad and skew(g) > 0.7 and kurtosis(g) > 1
-                and pb > 0.4 and pr > 0.2)
+    sk, ku = skew(g), kurtosis(g)
+    base = 0.015 < rng_ < 1.2 and rng_ > 5 * 1.4826 * mad
+    return bool(base and ((sk > 1.5 and ku > 3) or (sk > 0.7 and ku > 1 and pb > 0.4)))
 
 
 def profile(t, t0, w):

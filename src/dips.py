@@ -87,8 +87,22 @@ def analyse(t, gf, gerr, bt, bf, rt, rf):
         res.update(bp_over_g=float(np.nanmedian(db / dg)), rp_over_g=float(np.nanmedian(dr / dg)),
                    span_days=float(np.ptp([x[0] for x in dips])),
                    per_score=float(periodicity_score(np.array([x[0] for x in dips]), np.array(quiet))))
-    res['boyajian_class'] = bool(len(dips) >= 2 and res.get('span_days', 0) > 10 and len(dips) <= MAXFRAC * len(V)
-                                 and bright <= 1)
+    base = bool(len(dips) >= 2 and res.get('span_days', 0) > 10 and len(dips) <= MAXFRAC * len(V) and bright <= 1)
+    tier = None
+    if base:
+        dg = np.array([x[1] for x in dips])
+        bpg, rpg = res['bp_over_g'], res['rp_over_g']
+        chrom = bool(np.isfinite(bpg) and np.isfinite(rpg) and 0.3 <= rpg <= 1.3 and 0.8 <= bpg <= 2.5 and bpg >= rpg)
+        signif = bool(dg.max() > 6 * sig)
+        cv = float(np.std(dg) / np.mean(dg))
+        eb_like = bool((len(dg) >= 3 and cv < 0.15) or (len(dg) == 2 and cv < 0.05))
+        res.update(chromatic_ok=chrom, signif_ok=signif, depth_cv=cv, eb_like=eb_like)
+        if chrom and signif and not eb_like:
+            tier = 'A'
+        elif chrom and signif:
+            tier = 'B'
+    res['tier'] = tier
+    res['boyajian_class'] = tier == 'A'
     return res
 
 
