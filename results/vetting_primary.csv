@@ -1,0 +1,73 @@
+index,source_id,grade,note
+0,5244276981072395776,B,"two chromatic ~0.5 mag dips 2015 (multi-transit + single), quiet; south, no ZTF"
+1,5236649978172159616,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+2,4304741438974938368,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+3,5374259836955571072,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+4,5876011763540533120,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+5,1978221082809147392,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+6,2164800719932433152,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+7,1072871289964790656,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+8,870447866398884736,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+9,1201637536235757312,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+10,6070620408124364800,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+11,5083938739439445760,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+12,4302363852495037696,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+13,1727862804856539264,C,multi-visit chromatic ~0.25 mag dimming ~MJD 58540; LATER: published SB2 P=12.13 d with TESS dips -> EB
+14,164555250972983296,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+15,5228445765981014528,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+16,5860811805501903872,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+17,4751618118812181888,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+18,6860537633421973504,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+19,2082570341229868672,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+20,6260199886609797760,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+21,5249644448937154816,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+22,5351474142107420928,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+23,5475444932821015424,B,"re-examined after blind vetting: two ~0.2 mag near-grey dips (58050, 58600), similar depths -> EB possible"
+24,3013970729917461888,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+25,3091264606347482752,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+26,2658383996568527744,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+27,2041186201024813568,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+28,3395058745684641792,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+29,320176312835683456,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+30,270948222325571968,B,slow chromatic Gaia fade 2018-19 + independent ZTF ~100 d dip ~MJD 58700
+31,5594693329710573184,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+32,680664943898029568,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+33,4601065633751797248,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+34,2064698466905083008,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+35,1154541330048728448,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+36,2690127481378277632,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+37,2272264924831958016,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+38,5336095925848532224,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+39,1977434867589226496,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+40,963474865164551936,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+41,6054035645309675136,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+42,4920221629861196928,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+43,4594555150528464768,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+44,6855151121660143616,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+45,3468861848790568960,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+46,6454272480705278848,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+47,3691783188461390848,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+48,5246772799444281472,B,weak multi-visit chromatic dip ~MJD 57140
+49,676217797321673856,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+50,236310097058587264,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+51,5652616083291500544,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+52,6254812245268956928,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+53,3131631633871053696,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+54,4215972475084059520,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+55,149146488862079232,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+56,3174989328723421952,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+57,2966016522407026048,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+58,1851072256802607360,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+59,5317098392105583232,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+60,4019876603491842560,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+61,510373476351041920,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+62,2942903795856644480,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+63,4059790383114179584,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+64,5519311705863647232,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+65,5379122083531360256,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+66,963666317626577920,B,small multi-visit dips ~MJD 57450/57600; ZTF noisy
+67,4597810151623459968,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+68,1595369145449122176,B,Gaia chromatic fade 2019 + ZTF shallow dimming ~MJD 58700-59000
+69,5259279576717758208,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+70,1806124736866758272,C,single-visit outliers / EB-like / noisy or variable baseline / inconsistent bands
+71,2069397504731302272,B,"ZTF dip ~MJD 60600 (g,r); Gaia quiet"
