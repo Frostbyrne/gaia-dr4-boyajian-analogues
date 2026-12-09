@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this catalogue or code, please cite this repository."
+title: "A Gaia DR4 search for Boyajian's-star analogues"
+type: dataset
+authors:
+  - name: "Frostbyrne"
+repository-code: "https://github.com/Frostbyrne/gaia-dr4-boyajian-analogues"
+license: MIT
+date-released: 2026-12-09
+keywords: [Gaia DR4, KIC 8462852, Boyajian's star, dipper stars, epoch photometry, variable stars]

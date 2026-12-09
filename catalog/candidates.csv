@@ -1,0 +1,8 @@
+rank,source_id,ra,dec,G,bp_rp,ebpminrp,parallax,ruwe,W1_W2,verdict,evidence
+1,270948222325571968,68.248646,51.055195,12.73,1.306,0.5737,1.871,1.024,-0.006,STRONG CANDIDATE,"5 chromatic Gaia DR4 dips 2017-19 (BP/G 1.45, RP/G 0.66); independent ZTF and ASAS-SN show a structured ~500 d, 0.25 mag dimming (min MJD~58750) and a later ~0.1 mag dip (MJD~59300); TESS: no eclipses; no IR excess; no prior variability record"
+2,1595369145449122176,233.974721,52.269989,12.42,0.831,0.0367,2.906,0.959,-0.044,WEAK CANDIDATE,Gaia chromatic fade 2019; ZTF and ASAS-SN (4 cameras) confirm 0.02-0.05 mag dimming MJD 58710-59130; spotted/active star (TESS 0.5-1.2% modulation) may explain it
+3,963666317626577920,91.415102,47.082674,12.79,0.865,0.1296,2.29,0.988,-0.01,INCONCLUSIVE,two multi-visit Gaia dips MJD~57450/57650; single-camera ASAS-SN ~0.04 mag dimming overlapping; TESS rotation ~4.3 d
+4,5475444932821015424,156.999805,-22.141952,12.17,0.725,0.0157,1.536,1.064,-0.031,INCONCLUSIVE,"two ~0.2 mag near-grey Gaia dips (MJD~58050, 58600), similar depths: long-period EB not excluded; ZTF flat; not followed up in TESS"
+5,2069397504731302272,306.137141,44.723965,16.03,1.667,1.1488,0.503,0.957,-0.063,INCONCLUSIVE,"ZTF g,r dip MJD~60600; crowded field; ASAS-SN at noise limit"
+6,5246772799444281472,140.859091,-68.840515,12.17,0.753,0.0887,2.441,0.956,-0.016,LIKELY ARTEFACT,equal-brightness neighbour at 4 arcsec; ASAS-SN flat
+7,5244276981072395776,145.959945,-67.62858,15.03,0.83,0.1762,0.412,0.989,-0.041,REJECTED,"TESS: detached eccentric EB, P=11.431 d, deblended depth matches Gaia dips"

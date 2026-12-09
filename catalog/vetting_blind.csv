@@ -1,0 +1,73 @@
+index,source_id,grade,reason
+0,5244276981072395776,B,Coherent dips ~57220 and ~57420 in G/BP/RP; few points each
+1,5236649978172159616,B,Small multi-band dips ~57030 and ~58000; bright star; possibly scatter
+2,4304741438974938368,C,Single coherent dip at end; second event marginal
+3,5374259836955571072,C,Noisy; outliers mostly brightening; inconsistent bands
+4,5876011763540533120,C,Noisy scatter in both directions
+5,1978221082809147392,C,Gaia quiet; ZTF scattered isolated faint points (EB-like or instrumental)
+6,2164800719932433152,B,Four sharp coherent single-epoch dips; possible EB; no ZTF
+7,1072871289964790656,C,Single Gaia event ~57280; ZTF quiet
+8,870447866398884736,B,Two coherent dips (~56900 and ~58580); faint and somewhat noisy
+9,1201637536235757312,B,Two coherent dips (~57050 and ~57420) BP deeper; ATLAS-catalogued variable
+10,6070620408124364800,C,Visual double component; scatter both directions; crowding
+11,5083938739439445760,C,Outliers incl. brightenings; no coherent events
+12,4302363852495037696,C,Single dip at final epoch only
+13,1727862804856539264,B,One well-sampled coherent dip ~58550; only one event
+14,164555250972983296,B,Two coherent dips (~57220 and ~58700); single epochs
+15,5228445765981014528,C,Brightening outliers; no coherent dimming
+16,5860811805501903872,C,Faint; brightening outliers; noisy
+17,4751618118812181888,C,Catalogued EA eclipsing binary
+18,6860537633421973504,B,Two coherent single-point dips (~57880 and ~58780); bright star
+19,2082570341229868672,C,ZTF shows short sharp dips (EB-like); Gaia single points
+20,6260199886609797760,B,Coherent multi-point dip ~58550 plus ~57000; ZTF baseline mildly variable
+21,5249644448937154816,B,Two coherent single-point dips ~58600 and ~58690
+22,5351474142107420928,C,Brightening outliers only
+23,5475444932821015424,A,Two coherent dips (~58050 and ~58600 multi-point); quiet otherwise; ZTF flat
+24,3013970729917461888,B,Multi-point coherent dip ~57720; ZTF has scattered faint outliers
+25,3091264606347482752,C,Catalogued EA eclipsing binary
+26,2658383996568527744,C,Dips in G only; inconsistent bands; odd photometry (G fainter than BP)
+27,2041186201024813568,C,Slow trend; no discrete dimming events
+28,3395058745684641792,B,Two coherent single-point dips (~57620 and ~58780)
+29,320176312835683456,C,Noisy scatter
+30,270948222325571968,A,Prolonged coherent dimming BP-deeper in Gaia; confirmed structured dip in ZTF
+31,5594693329710573184,C,Quiet; isolated single-point outliers only
+32,680664943898029568,B,Several coherent single-epoch dips; similar depths could indicate EB
+33,4601065633751797248,C,Noisy scatter in both directions
+34,2064698466905083008,B,Two coherent single-point dips (~57750 and ~58360)
+35,1154541330048728448,B,One multi-point coherent dip ~58550; ZTF quiet
+36,2690127481378277632,B,Three coherent single-point dips BP deeper; possible EB
+37,2272264924831958016,C,Noisy; G/BP scatter; no coherent events
+38,5336095925848532224,C,Faint noisy baseline
+39,1977434867589226496,B,Two coherent single-point dips of equal depth; possible EB
+40,963474865164551936,C,Noisy; inconsistent bands
+41,6054035645309675136,C,Faint noisy baseline
+42,4920221629861196928,C,Very noisy baseline
+43,4594555150528464768,B,Two coherent dips (~58130 multi-point; ~58300); shallow
+44,6855151121660143616,C,Noisy RP; outliers; ZTF quiet
+45,3468861848790568960,C,Noisy; brightening outliers
+46,6454272480705278848,B,Three coherent single-point dips of similar depth; possible EB
+47,3691783188461390848,C,Single Gaia dip ~58500; ZTF quiet
+48,5246772799444281472,B,Multi-point dip ~57120 in G/BP; RP weak; single event
+49,676217797321673856,C,Catalogued EA eclipsing binary
+50,236310097058587264,B,Three coherent equal-depth single-point dips; EB plausible
+51,5652616083291500544,C,Noisy outliers
+52,6254812245268956928,C,Noisy baseline
+53,3131631633871053696,C,Single-point dip only
+54,4215972475084059520,B,Coherent shallow dips ~58450 (multi-point) and ~58580
+55,149146488862079232,C,No significant dimming; sparse ZTF
+56,3174989328723421952,C,Noisy baseline
+57,2966016522407026048,C,Noisy G/BP scatter
+58,1851072256802607360,B,Two small coherent dips (~57700 and ~58800); ZTF spike instrumental
+59,5317098392105583232,C,Isolated single-point outliers
+60,4019876603491842560,B,Coherent dips ~57700 and ~58500 (multi-point)
+61,510373476351041920,C,Faint noisy; brightening outliers; ZTF slow trend
+62,2942903795856644480,C,Messy photometry; inconsistent bands
+63,4059790383114179584,C,Quiet; no events
+64,5519311705863647232,C,Noisy baseline
+65,5379122083531360256,C,Noisy BP; no coherent events
+66,963666317626577920,A,Two multi-point coherent dips (~57450 and ~57650) BP deeper; quiet baseline
+67,4597810151623459968,C,No significant events
+68,1595369145449122176,B,Multi-point coherent fading at end; ZTF shows small dip; one event
+69,5259279576717758208,C,Isolated outliers
+70,1806124736866758272,C,Brightening outliers; noisy
+71,2069397504731302272,B,Gaia quiet; ZTF coherent g/r dip ~60600; possible second
