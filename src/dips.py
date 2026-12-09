@@ -50,8 +50,20 @@ def periodicity_score(tdip, tquiet, width=0.04, periods=None):
     return ok.mean()
 
 
+BAD = []   # list of (t0, t1) Gaia-time intervals masked for all stars (synchronous systematics), set by caller
+
+
+def masked(t):
+    t = np.asarray(t, float); m = np.zeros(len(t), bool)
+    for a, b in BAD:
+        m |= (t >= a) & (t < b)
+    return m
+
+
 def analyse(t, gf, gerr, bt, bf, rt, rf):
-    t = np.asarray(t, float); gr, gok = rel(gf)
+    t = np.asarray(t, float); gf = np.asarray(gf, float).copy(); gf[masked(t)] = np.nan
+    bf = np.asarray(bf, float).copy(); bf[masked(bt)] = np.nan; rf = np.asarray(rf, float).copy(); rf[masked(rt)] = np.nan
+    gr, gok = rel(gf)
     if gok.sum() < 30:
         return None
     t, gr = t[gok], gr[gok]
