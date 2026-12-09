@@ -14,7 +14,7 @@ Every message carries an AI-authorship disclosure. Evidence: https://github.com/
 
 ## 2. Tabetha Boyajian (LSU), Edward Schmidt (U. Nebraska), Gaia/dipper experts
 - **Channel:** email (addresses from their institutional pages).
-- **Status:** DRAFTED. Gmail sends from this agent were blocked by a permission check on 2026-12-07 (see the
+- **Status:** SENT 2026-12-08 by monitor to boyajian@lsu.edu (from lsu.edu faculty page). Schmidt not sent (no verified address). Tzanidakis (item 3) deferred: emailed about Gaia fading stars 2026-12-07; avoid a second unsolicited email. Was: DRAFTED. Gmail sends from this agent were blocked by a permission check on 2026-12-07 (see the
   bitcap OUTREACH.md), so this needs the monitor or a human.
 
 **Subject:** A Gaia DR4 Boyajian-analogue candidate with independent ZTF and ASAS-SN dimming
