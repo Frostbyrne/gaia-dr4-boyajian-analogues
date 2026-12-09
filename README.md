@@ -1,5 +1,7 @@
 # Gaia DR4 search for Boyajian's-star analogues
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011691.svg)](https://doi.org/10.5281/zenodo.25011691)
+
 **Result in one paragraph.** We searched Gaia DR4 epoch photometry (2014.6–2020.0) for main-sequence FGK stars
 behaving like KIC 8462852 ("Boyajian's star"): a quiet star with irregular, chromatic dimming events and no
 infrared excess. The search covered 403 million `vari_summary` sources, 1.37 million FGK main-sequence
